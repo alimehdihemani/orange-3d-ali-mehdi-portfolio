@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 145 170" role="img" aria-label="Ali Mehdi Hemani monogram">
+  <rect width="145" height="170" fill="#091434"/>
+  <path d="M0 128 145 36v134H0Z" fill="#00b7ff" opacity=".25"/>
+  <path d="M0 34 145 0v62L0 96Z" fill="#ff923e" opacity=".88"/>
+  <text x="72.5" y="104" fill="#fff" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">AMH</text>
+  <text x="72.5" y="128" fill="#b9e9ff" font-family="Arial, sans-serif" font-size="9" letter-spacing="2" text-anchor="middle">PORTFOLIO</text>
+</svg>
